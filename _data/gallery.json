@@ -30,20 +30,6 @@
       ]
     },
     {
-      "id": "8fd95518-6f1b-482a-8dcc-f21ab9247c8e",
-      "src": "/images/gallery/8fd95518-6f1b-482a-8dcc-f21ab9247c8e.jpg",
-      "width": 3517,
-      "height": 4548,
-      "name": "Mt.Princeton, Colorado",
-      "description": "Clouds form above Mt.Princeton (14,1496ft) as a hiking descends.",
-      "date": "2026-09-27",
-      "tags": [
-        "mountains",
-        "landscapes",
-        "colorado"
-      ]
-    },
-    {
       "id": "61cd3c72-dfb6-4a04-917e-e3c1191e5bc4",
       "src": "/images/gallery/61cd3c72-dfb6-4a04-917e-e3c1191e5bc4.jpg",
       "width": 3378,
@@ -139,6 +125,20 @@
       "tags": [
         "snow",
         "action",
+        "colorado"
+      ]
+    },
+    {
+      "id": "8fd95518-6f1b-482a-8dcc-f21ab9247c8e",
+      "src": "/images/gallery/8fd95518-6f1b-482a-8dcc-f21ab9247c8e.jpg",
+      "width": 3517,
+      "height": 4548,
+      "name": "Mt.Princeton, Colorado",
+      "description": "Clouds form above Mt.Princeton (14,1496ft) as a hiking descends.",
+      "date": "2026-09-27",
+      "tags": [
+        "mountains",
+        "landscapes",
         "colorado"
       ]
     },
@@ -396,6 +396,20 @@
       ]
     },
     {
+      "id": "1c62a995-02e8-41cf-8a8b-2339b41990dc",
+      "src": "/images/gallery/1c62a995-02e8-41cf-8a8b-2339b41990dc.jpg",
+      "width": 3113,
+      "height": 2407,
+      "name": "Snowboarder, Enchanted Forest",
+      "description": "",
+      "date": "2026-02-14",
+      "tags": [
+        "sports",
+        "snow",
+        "colorado"
+      ]
+    },
+    {
       "id": "d46c104c-3e88-4317-98af-4a59d9de55ae",
       "src": "/images/gallery/d46c104c-3e88-4317-98af-4a59d9de55ae.jpg",
       "width": 3472,
@@ -512,6 +526,22 @@
       "date": "2026-11-14",
       "tags": [
         "landscapes",
+        "climbing",
+        "sports",
+        "utah"
+      ]
+    },
+    {
+      "id": "d01299b4-d630-41ff-ae68-75cb4900f993",
+      "src": "/images/gallery/d01299b4-d630-41ff-ae68-75cb4900f993.jpg",
+      "width": 4501,
+      "height": 3481,
+      "name": "Canyoneering, Moab",
+      "description": "",
+      "date": "2026-11-13",
+      "tags": [
+        "desert",
+        "canyoneering",
         "climbing",
         "sports",
         "utah"
